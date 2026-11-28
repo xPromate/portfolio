@@ -1,0 +1,17 @@
+# Track only the website, CV and the PDF export helper.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/styles.css
+!/avatar-transparent.png
+!/profile.png
+!/cv-joao-moreira.pdf
+!/fonts/
+/fonts/*
+!/fonts/Roboto-Regular.ttf
+!/fonts/Roboto-Bold.ttf
+!/scripts/
+/scripts/*
+!/scripts/export_pdf.py
