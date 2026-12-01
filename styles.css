@@ -56,7 +56,8 @@ svg { width: 1.2rem; height: 1.2rem; }
 h1 { font-size: clamp(2.4rem, 4vw, 3.4rem); line-height: 1.15; letter-spacing: -.045em; }
 .profession { color: var(--green); font-size: 1.3rem; margin-top: .4rem; }
 .hero-description { max-width: 35rem; margin-top: 1.2rem; color: var(--muted); }
-.hero-actions { margin-top: 1.75rem; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin-top: 1.75rem; }
+.download-format { margin-left: .75rem; font-size: .75rem; opacity: .8; }
 .text-link { display: inline-flex; align-items: center; gap: .6rem; font-size: .9rem; }
 .portrait-frame { overflow: hidden; aspect-ratio: 1; background: transparent; }
 .portrait-frame img { width: 100%; height: 100%; object-fit: cover; }
@@ -69,7 +70,7 @@ h3 { font-size: 1.15rem; line-height: 1.4; }
 .job + .job { margin-top: 2.2rem; }
 .job-responsibilities { padding-left: 1.1rem; margin: .8rem 0 0; }
 .job-responsibilities li + li { margin-top: .45rem; }
-#competencias { border-top: 1px solid var(--line); }
+#skills { border-top: 1px solid var(--line); }
 .date-label { color: var(--muted); font-size: .875rem; margin-bottom: .35rem; }
 .job-meta { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin-top: .25rem; color: var(--muted); font-size: .875rem; }
 .job > p:not(.date-label) { margin-top: .8rem; }
@@ -77,6 +78,7 @@ h3 { font-size: 1.15rem; line-height: 1.4; }
 .tags li { font-size: .875rem; color: var(--green); }
 .section-heading { margin-bottom: 2rem; }
 .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 2.5rem; }
+.skills-grid strong { color: var(--ink); }
 .skills-grid dt { font-weight: 700; margin-bottom: .35rem; }
 .skills-grid dd { color: var(--muted); font-size: .95rem; }
 .education-section { border-top: 1px solid var(--line); padding-block: 3.5rem; display: grid; grid-template-columns: 240px 1fr; gap: 3rem; }
@@ -154,11 +156,13 @@ h3 { font-size: 1.15rem; line-height: 1.4; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: .55rem 1rem;
+  min-height: 48px;
+  padding: .7rem 1.25rem;
   border-radius: 4px;
   background: var(--green);
   color: var(--button-ink);
-  font-size: .9rem;
+  font-size: 1rem;
+  font-weight: 700;
   text-decoration: none;
 }
 .download-button:hover { background: var(--button-hover); }
